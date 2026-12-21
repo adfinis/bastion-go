@@ -6,10 +6,10 @@ require (
 	github.com/adrg/xdg v0.5.3
 	github.com/skeema/knownhosts v1.3.3
 	github.com/stretchr/testify v1.12.1
-	golang.org/x/crypto v0.60.0
+	golang.org/x/crypto v0.61.0
 )
 
 require (
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 )
